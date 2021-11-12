@@ -34,4 +34,5 @@ Reviews
 | review      | string    | not null              |
 
 User_id references Users
+
 Event_id references Events
