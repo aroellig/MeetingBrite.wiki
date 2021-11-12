@@ -21,6 +21,7 @@ Events
 | Date        | datetime  | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+
 Creator_id references Users
 
 Reviews
@@ -31,5 +32,6 @@ Reviews
 | Event_id    | integer   | not null              |
 | created_at  | datetime  | not null              |
 | review      | string    | not null              |
+
 User_id references Users
 Event_id references Events
