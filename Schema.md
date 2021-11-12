@@ -22,3 +22,14 @@ Events
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 Creator_id references Users
+
+Reviews
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | primary key, not null |
+| User_id     | integer   | not null              |
+| Event_id    | integer   | not null              |
+| created_at  | datetime  | not null              |
+| review      | string    | not null              |
+User_id references Users
+Event_id references Events
