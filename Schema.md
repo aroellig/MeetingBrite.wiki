@@ -9,3 +9,15 @@ Users
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
+Events
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | primary key, not null |
+| Title       | string    | not null              |
+| Description | string    | not null              |
+| Creator_id  | integer   | not null, foreign Key |
+| Capacity    | integer   | not null              |
+| Location    | string    | not null              |
+| Date        | datetime  | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
