@@ -37,5 +37,4 @@
     }
   },
 
-  session: { currentUserId: 25 }
 }
