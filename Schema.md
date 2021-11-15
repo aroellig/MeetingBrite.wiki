@@ -9,6 +9,10 @@
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
+ index on username, unique: true
+ index on email, unique: true
+ index on session_token, unique: true
+
 **Events**
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
@@ -23,6 +27,7 @@
 | updated_at  | datetime  | not null              |
 
 Creator_id references Users
+index on Creator_id
 
 **Reviews**
 | Column Name | Data Type | Details               |
@@ -36,3 +41,4 @@ Creator_id references Users
 User_id references Users
 
 Event_id references Events
+index on [:Event_id, :User_id], unique: true
