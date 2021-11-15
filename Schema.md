@@ -1,4 +1,4 @@
-Users
+**Users**
 | Column Name     | Data Type | Details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
@@ -9,7 +9,7 @@ Users
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
-Events
+**Events**
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | primary key, not null |
@@ -24,14 +24,14 @@ Events
 
 Creator_id references Users
 
-Reviews
+**Reviews**
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | primary key, not null |
 | User_id     | integer   | not null              |
 | Event_id    | integer   | not null              |
 | created_at  | datetime  | not null              |
-| review      | string    | not null              |
+| content     | string    | not null              |
 
 User_id references Users
 
