@@ -1,1 +1,2 @@
-MeetingBrite Design Docs
+Welcome to MeetingBrite
+
