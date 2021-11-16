@@ -17,28 +17,28 @@
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | primary key, not null |
-| Title       | string    | not null              |
-| Description | string    | not null              |
-| Creator_id  | integer   | not null, foreign Key |
-| Capacity    | integer   | not null              |
-| Location    | string    | not null              |
-| Date        | datetime  | not null              |
+| title       | string    | not null              |
+| description | string    | not null              |
+| creator_id  | integer   | not null, foreign Key |
+| capacity    | integer   | not null              |
+| location    | string    | not null              |
+| date        | datetime  | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-* Creator_id references Users
-* index on Creator_id
+* Creator_id references users
+* index on creator_id
 
 # Reviews
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | primary key, not null |
-| User_id     | integer   | not null              |
-| Event_id    | integer   | not null              |
+| user_id     | integer   | not null              |
+| event_id    | integer   | not null              |
 | created_at  | datetime  | not null              |
 | content     | string    | not null              |
 
-* User_id references Users
+* user_id references Users
 
-* Event_id references Events
-* index on [:Event_id, :User_id], unique: true
+* event_id references Events
+* index on [:event_id, :user_id], unique: true
