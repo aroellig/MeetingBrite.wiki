@@ -2,19 +2,19 @@
 *  /
     *   Splash
 *  /login
-*  SessionForm
+    *  SessionForm
 *  /signup
-*  SessionForm
+    *  SessionForm
 *  /feed
-*  EventIndex
-*  EventIndexItem
+    *  EventIndex
+       *  EventIndexItem
 *  /users/:user_Id
-*  ProfileComponent
-*  EventIndex
-*  EventIndexItem
+    *  ProfileComponent
+    *  EventIndex
+       *  EventIndexItem
 *  /events/new
-*  EventForm
+    *  EventForm
 *  /events/:event_Id
-*  EventShow
+    *  EventShow
 *  /events/:eventId/edit
-*  EventForm
+    *  EventForm
