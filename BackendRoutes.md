@@ -6,12 +6,12 @@
 ## users
 
    *  GET /api/users - returns the user information of events they have checked to attend
-*     POST /api/users - sign up
+   *  POST /api/users - sign up
 
 ## session
 
   *   POST /api/session - log in
-*     DELETE /api/session - log out
+  *   DELETE /api/session - log out
 
 ## events
 
@@ -26,4 +26,4 @@
 *     POST /api/reviews - creates a review
 *     PATCH /api/reviews/:id - edits a review
 *     DELETE /api/reviews/:id - removes a review
-*  
+
