@@ -37,7 +37,15 @@
         }
     }
   },
-
+ui: {
+    loading: true/false,
+    modal: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    reviewForm: ["Review Text cannot be blank"],
+  },
+  session: { currentUserId: 1 }
 }
 
 ```
