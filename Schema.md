@@ -1,4 +1,4 @@
-**Users**
+# Users
 | Column Name     | Data Type | Details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
@@ -13,7 +13,7 @@
  * index on email, unique: true
  * index on session_token, unique: true
 
-**Events**
+# Events
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | primary key, not null |
@@ -29,7 +29,7 @@
 * Creator_id references Users
 * index on Creator_id
 
-**Reviews**
+# Reviews
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | primary key, not null |
