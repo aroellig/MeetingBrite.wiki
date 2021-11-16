@@ -1,20 +1,20 @@
 
-    * /
-        * Splash
-    /login
-        SessionForm
-    /signup
-        SessionForm
-    /feed
-        ChirpIndex
-            ChirpIndexItem
-    /users/:userId
-        ProfileComponent
-        ChirpIndex
-            ChirpIndexItem
-    /chirps/new
-        ChirpForm
-    /chirps/:chirpId
-        ChirpShow
-    /chirps/:chirpId/edit
-        ChirpForm
+*      /
+*          Splash
+*     /login
+*         SessionForm
+*     /signup
+*         SessionForm
+*     /feed
+*         EventIndex
+*             EventIndexItem
+*     /users/:user_Id
+*         ProfileComponent
+*         EventIndex
+*             EventIndexItem
+*     /events/new
+*         EventForm
+*     /events/:event_Id
+*         EventShow
+*     /events/:eventId/edit
+*         EventForm
