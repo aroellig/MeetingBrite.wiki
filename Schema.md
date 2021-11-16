@@ -9,9 +9,9 @@
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
- index on username, unique: true
- index on email, unique: true
- index on session_token, unique: true
+ * index on username, unique: true
+ * index on email, unique: true
+ * index on session_token, unique: true
 
 **Events**
 | Column Name | Data Type | Details               |
@@ -26,8 +26,8 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-Creator_id references Users
-index on Creator_id
+* Creator_id references Users
+* index on Creator_id
 
 **Reviews**
 | Column Name | Data Type | Details               |
@@ -38,7 +38,7 @@ index on Creator_id
 | created_at  | datetime  | not null              |
 | content     | string    | not null              |
 
-User_id references Users
+* User_id references Users
 
-Event_id references Events
-index on [:Event_id, :User_id], unique: true
+* Event_id references Events
+* index on [:Event_id, :User_id], unique: true
