@@ -10,18 +10,18 @@ Meeting Bright, an EventBright clone, is an application that allows users to cre
 
 3. Create Event ( 2 days)
 
-    Logged in users can create their own events
-    Logged in users can edit their own existing events
+    * Logged in users can create their own events
+    * Logged in users can edit their own existing events
 
 4. Search Events ( 1 day)
 
-    Users can search for Events that they wish to attend
+    * Users can search for Events that they wish to attend
 
 
 5. RSVPs ( 2 days)
 
-    Logged in users can RSVP to state they are joining an event
-    The number of users attending is shown for each event
+    * Logged in users can RSVP to state they are joining an event
+    * The number of users attending is shown for each event
 
 6. Review Events
 Users can leave reviews of events they have attended
