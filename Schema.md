@@ -39,6 +39,6 @@
 | content     | string    | not null              |
 
 * user_id references Users
-
+* index on user_id, unique: true
 * event_id references Events
 * index on [:event_id, :user_id], unique: true
