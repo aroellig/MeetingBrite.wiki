@@ -7,8 +7,10 @@ Meeting Bright, an EventBright clone, is an application that allows users to cre
 
 
 ### 2. New account creation, login, and guest/demo login ( 2 days)
+
     * Users can sign up, sign in, log out
     * Users can use a demo login to try the site
+
 
 ### 3. Create Event ( 2 days)
     * Logged in users can create their own events
