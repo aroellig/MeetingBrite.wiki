@@ -1,5 +1,5 @@
 
-
+# MVP List
 Meeting Bright, an EventBright clone, is an application that allows users to create their own events as well as to search and join events in their own area.
 1. Hosting on Heroku 
    * setup to host on Heroku
