@@ -38,7 +38,7 @@
 | created_at  | datetime  | not null              |
 | content     | string    | not null              |
 
-* user_id references Users
+* user_id references users
 * index on user_id, unique: true
-* event_id references Events
+* event_id references events
 * index on [:event_id, :user_id], unique: true
