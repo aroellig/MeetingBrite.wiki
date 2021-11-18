@@ -9,36 +9,36 @@
 | `created_at`      | datetime  | not null              |
 | `updated_at  `    | datetime  | not null              |
 
- * index on username, unique: true
- * index on email, unique: true
- * index on session_token, unique: true
+ * index on `username, unique: true`
+ * index on `email, unique: true`
+ * index on `session_token, unique: true`
 
-# Events
+# `Events`
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | primary key, not null |
-| title       | string    | not null              |
-| description | string    | not null              |
-| creator_id  | integer   | not null, foreign Key |
-| capacity    | integer   | not null              |
-| location    | string    | not null              |
-| date        | datetime  | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| `id `         | integer   | primary key, not null |
+| `title `      | string    | not null              |
+| `description` | string    | not null              |
+| `creator_id ` | integer   | not null, foreign Key |
+| `capacity `   | integer   | not null              |
+| `location  `  | string    | not null              |
+| `date  `      | datetime  | not null              |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
 
-* Creator_id references users
-* index on creator_id
+* `creator_id` references `users`
+* index on `creator_id`
 
-# Reviews
+# `Reviews`
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | primary key, not null |
-| user_id     | integer   | not null              |
-| event_id    | integer   | not null              |
-| created_at  | datetime  | not null              |
-| content     | string    | not null              |
+| `id `         | integer   | primary key, not null |
+| `user_id `    | integer   | not null              |
+| `event_id`    | integer   | not null              |
+| `created_at`  | datetime  | not null              |
+| `content`     | string    | not null              |
 
-* user_id references users
-* index on user_id, unique: true
-* event_id references events
-* index on [:event_id, :user_id], unique: true
+* `user_id` references `users`
+* index on `user_id, unique: true`
+* `event_id` references `events`
+* index on `[:event_id, :user_id], unique: true`
