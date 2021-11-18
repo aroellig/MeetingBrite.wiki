@@ -4,7 +4,7 @@ Welcome to MeetingBrite
 
 Meeting Bright Live
 
-* MVP List
+*
 * Schema
 * Sample State
 * Frontend routes and components
