@@ -22,15 +22,14 @@ Meeting Bright, an EventBright clone, is an application that allows users to cre
    * Logged in users can RSVP to state they are joining an event
    * The number of users attending is shown for each event
 
-### 5. Search Events ( 1 day)
-
-   * Users can search for Events that they wish to attend
-   * Users can search for events based off keywords
-
-### 6. Review Events
+### 5. Review Events
 
   * Users can leave reviews of events they have attended
   * Users reviews can be out of five stars and they can leave a written comment
 
+### 6. Search Events ( 1 day)
+
+   * Users can search for Events that they wish to attend
+   * Users can search for events based off keywords
 
 ### 7. Production README ( 0.5 days)
