@@ -2,7 +2,7 @@ Welcome to MeetingBrite
 
 # Meeting Bright Design Docs
 
-Meeting Bright Live
+[Meeting Bright Live](https://meetingbrite.herokuapp.com/#/)
 
 * [MVP List](https://github.com/aroellig/MeetingBrite/wiki/MVP-List)
 * [Schema](https://github.com/aroellig/MeetingBrite/wiki/Schema)
